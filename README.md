@@ -9,15 +9,15 @@ O Qtigo é um presente especial de Dia dos Namorados, criado para celebrar o nos
 🔗 Confira o projeto: https://jhulin-irving.netlify.app
 
 Tecnologias Utilizadas
-	•	HTML5 – Estrutura da página.
-	•	CSS3 – Estilo e animações.
-	•	JavaScript – Interatividade e efeitos dinâmicos.
+ - HTML5 – Estrutura da página.
+ - CSS3 – Estilo e animações.
+ - JavaScript – Interatividade e efeitos dinâmicos.
 
 Funcionalidades
-	•	Galeria de Fotos – Imagens especiais para relembrar momentos juntos.
-	•	Música de Fundo – Trilha sonora que acompanha o clima romântico.
-	•	Mensagens Escritas – Pequenos textos e declarações de carinho.
-	•	Design Responsivo – Funciona bem em celular e computador.
+ - Galeria de Fotos – Imagens especiais para relembrar momentos juntos.
+ - Música de Fundo – Trilha sonora que acompanha o clima romântico.
+ - Mensagens Escritas – Pequenos textos e declarações de carinho.
+ - Design Responsivo – Funciona bem em celular e computador.
 
 Como Usar
 	1.	Abra o site: https://jhulin-irving.netlify.app
